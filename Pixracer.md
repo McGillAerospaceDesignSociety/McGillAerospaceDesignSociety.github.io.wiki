@@ -62,37 +62,42 @@
 ![](https://github.com/McGillAerospaceDesignSociety/McGillAerospaceDesignSociety.github.io/blob/master/img/pixracer/Screen%20Shot%202019-01-27%20at%2015.11.05.png)
 </details>
 
-Link: https://docs.px4.io/en/flight_controller/pixracer.html
+**Link:** https://docs.px4.io/en/flight_controller/pixracer.html
 
-Manuf: mRobotics
+**Manuf:** mRobotics
 
-Processor: STM32F427
+**Processor:** STM32F427
 
-I/O Coprocessor: N/A
+**I/O Coprocessor:** N/A
 
-Weight 10.54
-Dim. (LWH): 36*36*10
+**Weight** 10.54
 
-Sensors: "MPU9250 IMU+Mag
-ICM20608 Gyro
-HMC5983 Compass
-MS5611 Baro"
+**Dim. (LWH):** 36*36*10
 
-Interfaces: "6 PWM outputs
-CPPM / SBus RC input
-RSSI input
-I2C ports
-CAN port"
+### Sensors:
+* MPU9250 IMU+Mag
+* ICM206081 Gyro
+* HMC5983 Compass
+* MS5611 Baro
 
-Serial interfaces: 4 serial ports
-2 Telem w/ RTSCTS
-1 GPS
-1 Telem w/ signal inverter
+### Interfaces:
+* 6 PWM outputs
+* CPPM / SBus RC input
+* RSSI input
+* I2C ports
+* CAN port"
 
-Feature: "Hardware Safety Switch
-Piezo Buzzer
-Standard 30.5mm mounting holes"
+### Serial interfaces:
+* 4 serial ports
+* 2 Telem w/ RTSCTS
+* 1 GPS
+* 1 Telem w/ signal inverter
 
-Power Supply: Power Module Input
+### Feature: 
+* Hardware Safety Switch
+* Piezo Buzzer
+* Standard 30.5mm mounting holes"
 
-Notes: Pixhawk 1 miniaturization; compatible with racing drones with reduced itnerfaces
+**Power Supply:** Power Module Input
+
+**Notes:** Pixhawk 1 miniaturization; compatible with racing drones with reduced itnerfaces
