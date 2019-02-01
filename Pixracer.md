@@ -1,4 +1,4 @@
-<img src="https://docs.px4.io/assets/flight_controller/pixracer/pixracer_hero_grey.jpg" width="500">
+<img src="" width="500">
 
 # Wiring Diagrams
 <details>
