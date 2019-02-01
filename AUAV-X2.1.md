@@ -7,11 +7,7 @@
 ![]()
 
 </details>
-$$
 
-$$
-$$
-  
 **Link:** https://github.com/mRoboticsIO/Hardware/blob/master/X2.1/Docs/X21_graphical_datasheet.pdf
 
 **Manuf:** mRobotics
