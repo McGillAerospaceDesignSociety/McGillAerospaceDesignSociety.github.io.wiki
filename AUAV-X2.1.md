@@ -1,10 +1,10 @@
-<img src=https://docs.px4.io/assets/flight_controller/mro/mro_x2.1.jpg width="500">![]
+<img src= width="500">![]
 
 ## Wiring Guide
 <details>
  <summary>WIRING DIAGRAMS</summary>
 
-![](https://docs.px4.io/assets/flight_controller/mro/mro_x21_wiring.png)
+![]()
 
 </details>
 $$
