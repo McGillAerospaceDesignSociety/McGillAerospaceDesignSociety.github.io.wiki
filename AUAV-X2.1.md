@@ -1,4 +1,4 @@
- <img src= https://github.com/McGillAerospaceDesignSociety/McGillAerospaceDesignSociety.github.io/blob/master/img/WechatIMG289.jpeg width="500">![]
+ <img src= https://github.com/McGillAerospaceDesignSociety/McGillAerospaceDesignSociety.github.io/blob/master/img/WechatIMG290.jpeg width="500">![]
 
 ## Wiring Guide
 <details>
